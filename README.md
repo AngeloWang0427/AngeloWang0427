@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Angelo
 
-<!--
-**AngeloWang0427/AngeloWang0427** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Applied Mathematics student at The University of Texas at Austin, pursuing a certificate in Computational Science and Engineering.
 
-Here are some ideas to get you started:
+I'm interested in data science, quantitative research, statistical modeling, and applying mathematics to real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- Python
+- SQL
+- C++
+
+## Current Focus
+
+- Building reproducible data science and quantitative research projects
+- Strengthening my skills in statistics, machine learning, and time-series analysis
